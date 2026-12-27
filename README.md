@@ -1,6 +1,6 @@
 # taiko.rs Portable
 
-PSP homebrew adaptation of [taiko.rs](https://github.com/taiko-rs/taiko-rs). Made for PSP and tested in PPSSPP. Version 1.0.0.
+PSP homebrew adaptation of [taiko.rs](https://github.com/taiko-rs/taiko-rs). Version 1.0.0.
 
 ![taiko.rs Portable preview](preview.png)
 
