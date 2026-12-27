@@ -12,6 +12,6 @@ Open `TAIKORS/EBOOT.PBP` in PPSSPP, or copy `TAIKORS` to `PSP/GAME/` on PSP.
 
 ## Import charts
 
-Windows: install Python 3.10+ and FFmpeg, then run `Import.cmd` with `.osz`, `.rsz`, `.olz`, `.osu`, `.tja`, or `.tko` files. Charts are written to `TAIKORS/Songs`.
+Windows: install Python 3.10+ and FFmpeg. Put `.osz`, `.rsz`, `.olz`, `.osu`, `.tja`, or `.tko` files in `TAIKORS/`, beside `EBOOT.PBP`. Then run `Import.cmd` from the package folder. Imported charts go to `TAIKORS/Songs`.
 
 Supports osu!taiko and basic TJA charts. No online play, chart downloader, osu!standard conversion, or background video.
