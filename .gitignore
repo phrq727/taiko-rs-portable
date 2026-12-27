@@ -1,0 +1,15 @@
+# User maps and generated game data
+TAIKORS/Songs/*
+!TAIKORS/Songs/.gitkeep
+TAIKORS/config.bin
+TAIKORS/lastmenu.bin
+TAIKORS/*.sav
+TAIKORS/*.sv2
+TAIKORS/*.off
+TAIKORS/*.rpl
+TAIKORS/Replays/*
+TAIKORS/player.bin
+TAIKORS/skin.bin
+TAIKORS/sort.bin
+TAIKORS/mods.bin
+TAIKORS/titles.cache
